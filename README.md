@@ -34,4 +34,4 @@ python3 -m http.server 8000
 |---|---|
 | `index.html` | Page structure |
 | `style.css` | Mobile-first styles and breakpoint |
-| `cell_classification.ipynb` | Unrelated notebook (see the [cell-classification](https://github.com/mbedjoko/cell-classification) repo) |
+| `cell_classification.ipynb` | Cell-classification notebook, not part of the web assignment (a separate version is in the [cell-classification](https://github.com/mbedjoko/cell-classification) repo) |
